@@ -7,7 +7,7 @@ An AI-powered web application that analyzes resumes against job descriptions and
 
 ## 🚀 Live Demo
 (Optional)
-https://your-live-link.com
+
 
 ---
 
